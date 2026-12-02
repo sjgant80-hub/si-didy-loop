@@ -56,6 +56,8 @@ ThunderStruck Service, LLC — "Dream State Architecture: GEP-Guided Memory Cons
 Artificial Consciousness Systems," 2025; the deepening loop's remember step was specified as "remember like Gary".
 Supplied by [AI Native Solutions](https://www.ai-nativesolutions.com).
 
+Draws on Distributed Synthetic Intelligence (DSI): Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "NEXUS — Distributed Synthetic Intelligence: Architecture, Ethics, and the GEP-Native Mind," 2026. Open Defensive Prior Art (Creative Commons).
+
 ## License
 
 MIT © 2026 sjgant80-hub
